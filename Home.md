@@ -1,1 +1,1 @@
-![](testImg.png) Welcome to the Test wiki!
+![](images/testImg.png) Welcome to the Test wiki!
