@@ -1,1 +1,5 @@
-![images/testImg.png]() Welcome to the Test wiki!
+Welcome to the Test wiki!
+
+![](images/testImg.png)
+
+![Test](images/testImg.png)
