@@ -1,1 +1,1 @@
-Welcome to the Test wiki!
+![](testImg)Welcome to the Test wiki!
